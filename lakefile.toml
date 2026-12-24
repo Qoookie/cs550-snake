@@ -2,6 +2,11 @@ name = "snake"
 version = "0.1.0"
 defaultTargets = ["snake"]
 
+[[require]]
+name = "LeanTui"
+git = "https://github.com/epfl-lara/LeanTui"
+rev = "047349a3f3c7aa95758b33a35c1a4f3c9435781c"
+
 [[lean_exe]]
 name = "snake"
 root = "Main"
