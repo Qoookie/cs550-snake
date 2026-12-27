@@ -10,3 +10,7 @@ rev = "047349a3f3c7aa95758b33a35c1a4f3c9435781c"
 [[lean_exe]]
 name = "snake"
 root = "Main"
+
+[[lean_lib]]
+name = "Snake"
+roots = ["Logic"]
